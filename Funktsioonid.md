@@ -1,3 +1,9 @@
+* Kasutajaga profiiliga seotud tegevused
+  * Registeerimine
+    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
+  * Sisse logimine
+  * Konto kustutamine
+  * Kasutajaprofiili muutmine
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
@@ -5,12 +11,6 @@
   * Võimalus pakkumist muuta
   * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
   * Võimalus pakkumist kustutada
-* Kasutajaga profiiliga seotud tegevused
-  * Registeerimine
-    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
-  * Sisse logimine
-  * Konto kustutamine
-  * Kasutajaprofiili muutmine
 * Otsing
   * Kategooria
   * Vaba tekst
