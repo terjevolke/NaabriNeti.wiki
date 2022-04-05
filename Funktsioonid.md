@@ -3,4 +3,5 @@
 * Kasutajaga profiiliga seotud tegevused
   * Registeerimine
   * Sisse logimine
+  * Konto kustutamine
 
