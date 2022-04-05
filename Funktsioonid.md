@@ -6,6 +6,7 @@
   * Kasutajaprofiili muutmine
   * Kasutaja blokeerimine
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
+  * Sorteerimine?
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
     * Tšätt
