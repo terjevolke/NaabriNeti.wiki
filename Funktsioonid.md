@@ -2,7 +2,7 @@
 * Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
 * Kasutajaga profiiliga seotud tegevused
   * Registeerimine
-    * Esmane profiili ankeet
+    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud?)
   * Sisse logimine
   * Konto kustutamine
   * Kasutajaprofiili muutmine
