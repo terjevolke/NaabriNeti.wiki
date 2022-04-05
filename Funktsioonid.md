@@ -1,6 +1,6 @@
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
 * Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
-* Kasutajaga seotud tegevused
+* Kasutajaga profiiliga seotud tegevused
   * Registeerimine
   * Sisse logimine
 
