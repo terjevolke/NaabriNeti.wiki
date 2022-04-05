@@ -4,4 +4,11 @@
   * Registeerimine
   * Sisse logimine
   * Konto kustutamine
+  * 
+* Otsing
+  * Kategooria
+  * Vaba tekst
+* Teavitused
+  * Saan teavituse, kui mind huvitav toode/teenus ilmub keskkonda
+
 
