@@ -1,5 +1,10 @@
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
+* Võimalus vaadata ühe pakkumise vaadet
+  * Võimalus suhelda pakkujaga
 * Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
+  * Võimalus pakkumist muuta
+  * Võimalus pakkumist muuta mitteaktiivseks
+  * Võimalus pakkumist kustutada
 * Kasutajaga profiiliga seotud tegevused
   * Registeerimine
     * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
