@@ -3,7 +3,7 @@
   * Võimalus suhelda pakkujaga
 * Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
   * Võimalus pakkumist muuta
-  * Võimalus pakkumist muuta mitteaktiivseks
+  * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
   * Võimalus pakkumist kustutada
 * Kasutajaga profiiliga seotud tegevused
   * Registeerimine
