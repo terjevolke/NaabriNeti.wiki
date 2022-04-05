@@ -4,9 +4,12 @@
   * Sisse logimine
   * Konto kustutamine
   * Kasutajaprofiili muutmine
+  * Kasutaja blokeerimine
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
+    * Tšätt
+    * Helistamine
 * Võimalus pakkuda ja küsida oma ülejäävaid/puuduolevaid tooteid ja teenuseid
   * Võimalus pakkumist muuta
   * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
