@@ -7,6 +7,8 @@
   * Kasutaja blokeerimine
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
   * Sorteerimine?
+* Listi vaade
+  * Sorteerimine
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
     * Tšätt
