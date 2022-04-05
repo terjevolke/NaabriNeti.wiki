@@ -16,5 +16,7 @@
   * Vaba tekst
 * Teavitused
   * Saan teavituse, kui mind huvitav toode/teenus ilmub keskkonda
-
-
+* Kogukonda panustamise tunnustamine
+  * Saab osta erinevaid tunnustusmedaleid
+  * Saab kinkida kasutajatele ostetud medaleid
+* Südamekese kinkimine
