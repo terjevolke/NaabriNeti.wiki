@@ -2,9 +2,10 @@
 * Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
 * Kasutajaga profiiliga seotud tegevused
   * Registeerimine
+    * Esmane profiili ankeet
   * Sisse logimine
   * Konto kustutamine
-  * 
+  * Kasutajaprofiili muutmine
 * Otsing
   * Kategooria
   * Vaba tekst
