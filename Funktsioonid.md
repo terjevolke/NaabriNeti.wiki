@@ -1,7 +1,7 @@
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
-* Võimalus pakkuda oma ülejäävaid tooteid ja teenuseid
+* Võimalus pakkuda ja küsida oma ülejäävaid/puuduolevaid tooteid ja teenuseid
   * Võimalus pakkumist muuta
   * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
   * Võimalus pakkumist kustutada
