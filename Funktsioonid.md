@@ -1,6 +1,6 @@
 * ### KASUTAJA PROFIILIGA SEOTUD TEGEVUSED
   * **REGISTREERIMINE**
-    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
+    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? vanusepiirang? saab skipida)
     * Kasutajalt palutakse sisestada oma emaili aadress, kasutajanimi, parool, vanus, asukoht ja valikuliselt telefoni number.
   * **SISSE LOGIMINE**
       * Sisse logitakse emaili või kasutaja nimega ja parooliga.
