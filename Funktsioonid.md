@@ -47,14 +47,15 @@
   * Vaba tekst
     * Otsides teksti järgi otsib arvuti SQL serverist samu/sarnaseid keyworde.
 
-* Teavitused
+* **TEAVITUSED**
   * Saan teavituse, kui mind huvitav toode/teenus ilmub keskkonda
     * Teavitused tulevad selle järgi mis sulle huvi pakub.
 
-* Kogukonda panustamise tunnustamine
+* **MEDALID**
   * Saab osta erinevaid tunnustusmedaleid
     * Neid saab kinkida teistele.
   * Saab kinkida kasutajatele ostetud medaleid
     * Medalitel oma tasemed.
 
-* Südamekese kinkimine
+* **SÜDAMEKESE KINKIMINE**
+  * Südameid saab anda tasuta teistele kasutajatele.
