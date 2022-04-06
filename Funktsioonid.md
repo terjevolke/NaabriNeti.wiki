@@ -3,7 +3,7 @@
     * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
     * Kasutajalt palutakse sisestada oma emaili aadress, kasutajanimi, parool, vanus, asukoht ja valikuliselt telefoni number.
   * **SISSE LOGIMINE**
-    * Sisse logitakse emaili või kasutaja nimega ja parooliga.
+------* Sisse logitakse emaili või kasutaja nimega ja parooliga.
       * Sisestatud email ja kasutajanimi võrreldakse SQL andmebaasis olevate objektidega. Kui ükski ei kattu saab kasutaja errori. 
       * Sisestatud parool enkrüpteeritakse SHA-1 meetodiga ja võrreldakse SQL andmebaasis olevate enkrüpteeritud paroolidega. Kui parool ei kattu ühegi 
         objektiga, siis saab kasutaja errori.
