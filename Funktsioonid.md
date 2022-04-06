@@ -1,5 +1,5 @@
-* **KASUTAJA PROFIILIGA SEOTUD TEGEVUSED**
-  * **REGISTREERIMINE**
+**KASUTAJA PROFIILIGA SEOTUD TEGEVUSED**
+--REGISTREERIMINE
     * Kasutajalt palutakse sisestada oma emaili aadress, kasutajanimi, parool, vanus, asukoht ja valikuliselt telefoni number.
       * Emaili aadress võrreldakse SQL andmebaasis olevate objektidega, kui ükski ei kattu siis on email korrektne.
         * Kui emaili aadress on korrektne, sisestatakse see SQL andmebaasi.
