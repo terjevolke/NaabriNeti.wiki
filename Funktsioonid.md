@@ -1,5 +1,5 @@
 * Kasutajaga profiiliga seotud tegevused
-  * Registeerimine
+  * **REGISTREERIMINE**
     * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
   * **SISSE LOGIMINE**
     * Sisse logitakse emaili või kasutaja nimega ja parooliga.
