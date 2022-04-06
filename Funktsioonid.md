@@ -14,11 +14,11 @@
       * Sisestatud parool enkrüpteeritakse SHA-1 meetodiga ja võrreldakse SQL andmebaasis olevate enkrüpteeritud paroolidega. Kui parool ei kattu ühegi 
         objektiga, siis saab kasutaja errori.
       * Sisse logimiseks peab email ja/või kasutajanimi kattuma parooliga läbi sama ID.
-  * Konto kustutamine
+  * **KONTO KUSTUTAMINE**
     * Konto kustutamisel tuleb kasutajal emaili kaudu kinnitada tegevus. 
-  * Kasutajaprofiili muutmine
+  * **KASUTAJAPROFIILI MUUTMINE**
     * Kasutaja saab muuta kõike oma profiili kohta, nagu näiteks kasutajanime, emaili ja parooli.
-  * Kasutaja blokeerimine
+  * **KASUTAJATE BLOKEERIMINE**
     * Kasutaja saab blokeerida teisi kasutajaid. Peale blokeerimist ei tule blokeeritud kasutajad esile kaardil ega ka otsingus.
 
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
