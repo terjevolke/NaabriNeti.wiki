@@ -21,32 +21,40 @@
   * **KASUTAJATE BLOKEERIMINE**
     * Kasutaja saab blokeerida teisi kasutajaid. Peale blokeerimist ei tule blokeeritud kasutajad esile kaardil ega ka otsingus.
 
-* Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
-  * Sorteerimine?
-  * Valikuline?
+* **KAARDIVAADE**
+  * Heatmap
+    * Heatmap näitab seda, kui tihedalt ja kui palju pakkumisi ning soove on teatud ala peal.
+  * Markerid
+    * Markerid näitavad mis soovid ja pakkumised on. Markerid on erinevate värvide ja piltidega, et kiirelt ära näidata mida pakutakse/soovitakse.
   
-* Listi vaade
+* **LISTI VAADE**
   * Sorteerimine
+    * Sorteeritakse kategooriate järgi. Näiteks: Toiduained, puuviljad, aiatööriistad, jne...
 
-* Võimalus vaadata ühe pakkumise vaadet
-  * Võimalus suhelda pakkujaga
-    * Tšätt
-    * Helistamine
+* **PAKKUMISE VAADE/SOOVI VAADE**
+  * Võimalus suhelda pakkujaga/soovijaga.
+    * Tekstimine üksteise vahel.
+    * Helistamine.
 
-* Võimalus pakkuda ja küsida oma ülejäävaid/puuduolevaid tooteid ja teenuseid
-  * Võimalus pakkumist muuta
-  * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
-  * Võimalus pakkumist kustutada
+* **VÕIMALUS PAKKUDA TOOTEID/TEENUSEID**
+  * Võimalus pakkumist muuta.
+  * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi.
+  * Võimalus pakkumist kustutada.
 
-* Otsing
-  * Kategooria
+* **OTSING**
+  * Kategooriad
+    * Näiteks: Puuviljad, toit, autod, arvutid, jne...
   * Vaba tekst
+    * Otsides teksti järgi otsib arvuti SQL serverist samu/sarnaseid keyworde.
 
 * Teavitused
   * Saan teavituse, kui mind huvitav toode/teenus ilmub keskkonda
+    * Teavitused tulevad selle järgi mis sulle huvi pakub.
 
 * Kogukonda panustamise tunnustamine
   * Saab osta erinevaid tunnustusmedaleid
+    * Neid saab kinkida teistele.
   * Saab kinkida kasutajatele ostetud medaleid
+    * Medalitel oma tasemed.
 
 * Südamekese kinkimine
