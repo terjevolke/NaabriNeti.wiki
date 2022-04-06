@@ -1,4 +1,4 @@
-* ### Kasutajaga profiiliga seotud tegevused
+* ### KASUTAJA PROFIILIGA SEOTUD TEGEVUSED
   * **REGISTREERIMINE**
     * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
     * Kasutajalt palutakse sisestada oma emaili aadress, kasutajanimi, parool, vanus, asukoht ja valikuliselt telefoni number.
