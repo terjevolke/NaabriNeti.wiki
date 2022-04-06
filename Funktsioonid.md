@@ -10,24 +10,32 @@
   * Konto kustutamine
   * Kasutajaprofiili muutmine
   * Kasutaja blokeerimine
+
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
   * Sorteerimine?
+
 * Listi vaade
   * Sorteerimine
+
 * Võimalus vaadata ühe pakkumise vaadet
   * Võimalus suhelda pakkujaga
     * Tšätt
     * Helistamine
+
 * Võimalus pakkuda ja küsida oma ülejäävaid/puuduolevaid tooteid ja teenuseid
   * Võimalus pakkumist muuta
   * Võimalus pakkumist muuta aktiivne pakkumine mitteaktiivseks ja vastupidi
   * Võimalus pakkumist kustutada
+
 * Otsing
   * Kategooria
   * Vaba tekst
+
 * Teavitused
   * Saan teavituse, kui mind huvitav toode/teenus ilmub keskkonda
+
 * Kogukonda panustamise tunnustamine
   * Saab osta erinevaid tunnustusmedaleid
   * Saab kinkida kasutajatele ostetud medaleid
+
 * Südamekese kinkimine
