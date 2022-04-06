@@ -20,7 +20,8 @@
 
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
   * Sorteerimine?
-
+  * Valikuline?
+  
 * Listi vaade
   * Sorteerimine
 
