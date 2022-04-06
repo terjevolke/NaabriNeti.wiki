@@ -6,6 +6,7 @@
       * Sisestatud email ja kasutajanimi võrreldakse SQL andmebaasis olevate objektidega. Kui ükski ei kattu saab kasutaja errori. 
       * Sisestatud parool enkrüpteeritakse SHA-1 meetodiga ja võrreldakse SQL andmebaasis olevate enkrüpteeritud paroolidega. Kui parool ei kattu ühegi 
         objektiga, siis saab kasutaja errori.
+      * Sisse logimiseks peab email ja/või kasutajanimi kattuma parooliga läbi sama ID.
   * Konto kustutamine
   * Kasutajaprofiili muutmine
   * Kasutaja blokeerimine
