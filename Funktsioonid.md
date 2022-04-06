@@ -1,6 +1,5 @@
 * ### KASUTAJA PROFIILIGA SEOTUD TEGEVUSED
   * **REGISTREERIMINE**
-    * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
     * Kasutajalt palutakse sisestada oma emaili aadress, kasutajanimi, parool, vanus, asukoht ja valikuliselt telefoni number.
       * Emaili aadress võrreldakse SQL andmebaasis olevate objektidega, kui ükski ei kattu siis on email korrektne.
         * Kui emaili aadress on korrektne, sisestatakse see SQL andmebaasi.
@@ -8,6 +7,7 @@
         * Kui kasutajanimi on korrektne, sisestatakse see SQL andmebaasi.
       * Parool peab vähemalt 8 karakterit pikk olema ja peab sisaldama numbreid.
         * Kui parool on korrektne, enkrüpteeritakse see ja sisestatakse SQL andmebaasi. 
+    * Peale registreerimist antakse kasutajale ankeet, kus saab valida asju millest ta huvitatud on. Seda saab skippida.
   * **SISSE LOGIMINE**
       * Sisse logitakse emaili või kasutaja nimega ja parooliga.
       * Sisestatud email ja kasutajanimi võrreldakse SQL andmebaasis olevate objektidega. Kui ükski ei kattu saab kasutaja errori. 
