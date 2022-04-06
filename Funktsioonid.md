@@ -2,6 +2,7 @@
   * Registeerimine
     * Esmane profiili ankeet (millest sa oled huvitatud ja mida sa pakud? saab skipida)
   * Sisse logimine
+    * Sisse logitakse emaili või kasutaja nimega ja parooliga.
   * Konto kustutamine
   * Kasutajaprofiili muutmine
   * Kasutaja blokeerimine
