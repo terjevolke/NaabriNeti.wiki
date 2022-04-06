@@ -15,8 +15,11 @@
         objektiga, siis saab kasutaja errori.
       * Sisse logimiseks peab email ja/või kasutajanimi kattuma parooliga läbi sama ID.
   * Konto kustutamine
+    * Konto kustutamisel tuleb kasutajal emaili kaudu kinnitada tegevus. 
   * Kasutajaprofiili muutmine
+    * Kasutaja saab muuta kõike oma profiili kohta, nagu näiteks kasutajanime, emaili ja parooli.
   * Kasutaja blokeerimine
+    * Kasutaja saab blokeerida teisi kasutajaid. Peale blokeerimist ei tule blokeeritud kasutajad esile kaardil ega ka otsingus.
 
 * Kaardivaade, kus on markerite abil näha, mida piirkonnas pakutakse
   * Sorteerimine?
