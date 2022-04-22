@@ -4,3 +4,5 @@
 *  https://www.pocketpro.ee/  võtta šnitti otsingust jms?
 *  http://www.help.ee/onnepank/  õnnepank, pmst sama asi
 *  https://dspace.ut.ee/bitstream/handle/10062/42229/jansen_kristjan.pdf?sequence=1&isAllowed=y/ Kika töö alternatiivvaluutadest
+*  http://vancouverfoodnetworks.com/#connect  sarnased grupid Vancouveris, millest Oliver rääkis
+*  https://naabrid.ee/ - abilised-abivajajad sinu lähedal - kaardirakendus ja sisu peaaegu nagu meil, millegipärats ei ole käima läinud..
