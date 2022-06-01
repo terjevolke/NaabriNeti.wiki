@@ -1,4 +1,5 @@
 *  https://www.figma.com/file/fNbF7PGR136YHITQyJmElo/Naabri-Neti?node-id=0%3A1  Figma
+*  https://www.figma.com/file/AD5JzW3LouWZXRaZEgd3Mn/Naabri-Neti-(Copy)?node-id=0%3A1  uus Figma
 *  https://map.snapchat.com/  heatmapi näide
 *  https://weuse.dk/en/homepage/  sarnane platvorm
 *  https://www.pocketpro.ee/  võtta šnitti otsingust jms?
